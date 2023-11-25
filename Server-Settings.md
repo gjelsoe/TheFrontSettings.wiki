@@ -1,4 +1,8 @@
-## The Front Server Options and Default Values. Some may be omitted others Must be included. (Version **1.0.15**)
+# The Front Server Options and Default Values.
+
+Some may be omitted others Must be included. (Version **1.0.15**)
+
+## Basic Server Settings
 
 ### Server Name
 
@@ -145,6 +149,8 @@
 >Found under: *Basic Server Settings*<br>
 
 *** 
+
+## Adv. Server Settings
 
 ### Server save interval
 
@@ -437,6 +443,8 @@
 >Found under: *Adv. Server Settings*<br>
 
 *** 
+
+## Survival
 
 ### Heat RES Boost rate
 
@@ -798,6 +806,8 @@
 
 *** 
 
+## NPCs
+
 ### All monster respawn time rate
 
 `NpcRespawnRatio=1`
@@ -989,6 +999,8 @@
 >Found under: *NPCs*<br>
 
 *** 
+
+## Construct DEF
 
 ### Player Beacon limit
 
@@ -1230,6 +1242,8 @@
 
 *** 
 
+## Resources
+
 ### Resource collection rate
 
 `GMMaxRetrieveProductsRate=-1`
@@ -1313,6 +1327,8 @@
 >Found under: *Resources*<br>
 
 *** 
+
+## Combat
 
 ### Melee DMG vs. NPC rate
 
@@ -1409,6 +1425,8 @@
 >Found under: *Combat*<br>
 
 *** 
+
+## Vehicles
 
 ### Vehicle vs. player DMG rate
 
