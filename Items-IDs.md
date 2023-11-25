@@ -2,7 +2,7 @@
 
 The following IDs can be used in Admin Console by pressing "`".
 
-It can also be used with some Server settings.
+It can also be used with some Server settings such as [CharacterInitItem](https://github.com/gjelsoe/TheFrontSettings/wiki/Server-Settings#items-on-respawn)
 
 ## Workbench
 
