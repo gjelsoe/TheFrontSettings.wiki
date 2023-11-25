@@ -226,6 +226,8 @@
 
 `GMDeathInventoryLifeSpan=1800`
 
+>Value Range: 0-3600<br>
+>Value Increment: 10<br>
 >Description: Items dropped on death will disappear after this amount of time (in seconds)<br>
 >Required to be set: No<br>
 >Found under: *Adv. Server Settings*<br>
@@ -266,6 +268,8 @@
 
 `GMDiscardBoxLifeSpan=300`
 
+>Value Range: 0-600<br>
+>Value Increment: 10<br>
 >Description: Items discarded will disappear after this amount of time (in seconds)<br>
 >Required to be set: No<br>
 >Found under: *Adv. Server Settings*<br>
@@ -276,6 +280,8 @@
 
 `GMRebirthBaseCD=10`
 
+>Value Range: 0-60<br>
+>Value Increment: 1<br>
 >Description: Basic revival cooldown duration (in seconds)<br>
 >Required to be set: No<br>
 >Found under: *Adv. Server Settings*<br>
@@ -286,6 +292,8 @@
 
 `GMRebirthExtraCD=1`
 
+>Value Range: 0-20<br>
+>Value Increment: 1<br>
 >Description: Amount by which revival cooldown increases after multiple deaths (in seconds)<br>
 >Required to be set: No<br>
 >Found under: *Adv. Server Settings*<br>
@@ -296,6 +304,8 @@
 
 `GMPenaltiesMaxNum=5`
 
+>Value Range: 0-10<br>
+>Value Increment: 1<br>
 >Description: Death stack limit<br>
 >Required to be set: No<br>
 >Found under: *Adv. Server Settings*<br>
@@ -306,6 +316,8 @@
 
 `GMPenaltiesCD=600`
 
+>Value Range: 0-600<br>
+>Value Increment: 10<br>
 >Description: Time after which stacked revival cooldowns are reset (in seconds)<br>
 >Required to be set: No<br>
 >Found under: *Adv. Server Settings*<br>
@@ -326,6 +338,8 @@
 
 `GMAttackCityCdRatio=1`
 
+>Value Range: 0-10<br>
+>Value Increment: 1<br>
 >Description: Multiplies the cooldown time between supply deliveries.<br>
 >Required to be set: No<br>
 >Found under: *Adv. Server Settings*<br>
@@ -428,6 +442,8 @@
 
 `PlayerHotDefAddRate=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 0.1<br>
 >Description: Multiplies character Heat RES.<br>
 >Required to be set: No<br>
 >Found under: *Survival*<br>
@@ -438,6 +454,8 @@
 
 `PlayerIceDefAddRate=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 0.1<br>
 >Description: Multiplies character Cold RES.<br>
 >Required to be set: No<br>
 >Found under: *Survival*<br>
@@ -448,6 +466,8 @@
 
 `HeadNameDisplayDist_Team=200`
 
+>Value Range: 0-400<br>
+>Value Increment: 1<br>
 >Description: Max distance at which you can see a squadmate's name (in meters)<br>
 >Required to be set: No<br>
 >Found under: *Survival*<br>
@@ -458,6 +478,8 @@
 
 `HeadNameDisplayDist_Enemy=20`
 
+>Value Range: 0-40<br>
+>Value Increment: 1<br>
 >Description: Max distance at which you can see a non-squadmate's name (in meters)<br>
 >Required to be set: No<br>
 >Found under: *Survival*<br>
@@ -468,6 +490,8 @@
 
 `PlayerDeathAvatarItemDurableRate=0`
 
+>Value Range: 0-1<br>
+>Value Increment: 0.1<br>
 >Description: On death, the Durability of equipped items will fall by max Durability times this amount (does not affect drops)<br>
 >Required to be set: No<br>
 >Found under: *Survival*<br>
@@ -478,6 +502,8 @@
 
 `PlayerDeatShortcutItemDurableRate=0`
 
+>Value Range: 0-1<br>
+>Value Increment: 0.1<br>
 >Description: On death, the Durability of hotbar items will fall by max Durability times this amount (does not affect drops)<br>
 >Required to be set: No<br>
 >Found under: *Survival*<br>
@@ -488,6 +514,8 @@
 
 `GMCraftTimeRate=1`
 
+>Value Range: 0-10<br>
+>Value Increment: 0.1<br>
 >Description: Multiplies item crafting/repair time.<br>
 >Required to be set: No<br>
 >Found under: *Survival*<br>
@@ -498,6 +526,8 @@
 
 `PlayerAddExpRate=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 0.1<br>
 >Description: Multiplies all XP earned.<br>
 >Required to be set: No<br>
 >Found under: *Survival*<br>
@@ -508,6 +538,8 @@
 
 `PlayerKillAddExpRate=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 0.1<br>
 >Description: Multiplies XP earned from killing monsters<br>
 >Required to be set: No<br>
 >Found under: *Survival*<br>
@@ -518,6 +550,8 @@
 
 `PlayerFarmAddExpRate=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 0.1<br>
 >Description: Multiplies XP earned from collecting resources<br>
 >Required to be set: No<br>
 >Found under: *Survival*<br>
@@ -528,6 +562,8 @@
 
 `PlayerCraftAddExpRate=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 0.1<br>
 >Description: Multiplies XP earned from crafting items<br>
 >Required to be set: No<br>
 >Found under: *Survival*<br>
@@ -538,6 +574,8 @@
 
 `MoveSpeedRate=1`
 
+>Value Range: 0-5<br>
+>Value Increment: 0.1<br>
 >Description: Multiplies movement speed<br>
 >Required to be set: No<br>
 >Found under: *Survival*<br>
@@ -548,6 +586,8 @@
 
 `JumpRate=1`
 
+>Value Range: 0-5<br>
+>Value Increment: 0.1<br>
 >Description: Multiplies jump height<br>
 >Required to be set: No<br>
 >Found under: *Survival*<br>
@@ -558,6 +598,8 @@
 
 `PlayerLandedDamageRate=1`
 
+>Value Range: 0-10<br>
+>Value Increment: 0.1<br>
 >Description: Multiplies damage taken from falls.<br>
 >Required to be set: No<br>
 >Found under: *Survival*<br>
@@ -616,6 +658,8 @@
 
 `PlayerStaminaCostRate=1`
 
+>Value Range: 0-10<br>
+>Value Increment: 0.1<br>
 >Description: Multiplies stamina consumption speed.<br>
 >Required to be set: No<br>
 >Found under: *Survival*<br>
@@ -638,6 +682,8 @@
 
 `GMHungerDecRatio=1`
 
+>Value Range: 0-10<br>
+>Value Increment: 0.1<br>
 >Description: Multiplies Fullness consumption speed.<br>
 >Required to be set: No<br>
 >Found under: *Survival*<br>
@@ -672,6 +718,8 @@
 
 `GMWaterDecRatio=1`
 
+>Value Range: 0-10<br>
+>Value Increment: 0.1<br>
 >Description: Multiplies Hydration consumption speed.<br>
 >Required to be set: No<br>
 >Found under: *Survival*<br>
@@ -718,6 +766,8 @@
 
 `PlayerBreathCostRate=1`
 
+>Value Range: 0-10<br>
+>Value Increment: 0.1<br>
 >Description: Multiplies Oxygen consumption speed.<br>
 >Required to be set: No<br>
 >Found under: *Survival*<br>
@@ -740,6 +790,8 @@
 
 `GMFoodDragDurationRate=1`
 
+>Value Range: 0-10<br>
+>Value Increment: 1<br>
 >Description: Multiplies the duration of effect of food and meds.<br>
 >Required to be set: No<br>
 >Found under: *Survival*<br>
@@ -750,6 +802,8 @@
 
 `NpcRespawnRatio=1`
 
+>Value Range: 0-10<br>
+>Value Increment: 1<br>
 >Description: Multiplies time before dead wild NPCs can respawn.<br>
 >Required to be set: No<br>
 >Found under: *NPCs*<br>
@@ -772,6 +826,8 @@
 
 `HumanBodyStayTime=10`
 
+>Value Range: 0-60<br>
+>Value Increment: 1<br>
 >Description: Human NPC corpses will disappear after this amount of time (in seconds)<br>
 >Required to be set: No<br>
 >Found under: *NPCs*<br>
@@ -782,6 +838,8 @@
 
 `GMNPCLootableItemRatio=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 1<br>
 >Description: Multiplies the amount of items dropped by a wild NPC on death.<br>
 >Required to be set: No<br>
 >Found under: *NPCs*<br>
@@ -804,6 +862,8 @@
 
 `WildNPCDamageRate=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 0.1<br>
 >Description: Multiplies the damage dealt by wild NPCs.<br>
 >Required to be set: No<br>
 >Found under: *NPCs*<br>
@@ -850,6 +910,8 @@
 
 `CityNPCDamageRate=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 0.1<br>
 >Description: Multiplies the damage dealt by raid NPCs.<br>
 >Required to be set: No<br>
 >Found under: *NPCs*<br>
@@ -896,6 +958,8 @@
 
 `NpcDisplayDistance=50`
 
+>Value Range: 0-50<br>
+>Value Increment: 1<br>
 >Description: Max distance at which you can see an NPC's name (in meters)<br>
 >Required to be set: No<br>
 >Found under: *NPCs*<br>
@@ -906,6 +970,8 @@
 
 `GMInventoryGainRate=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 1<br>
 >Description: Multiplies the amount of resources received upon collection.<br>
 >Required to be set: No<br>
 >Found under: *NPCs*<br>
@@ -916,6 +982,8 @@
 
 `GMCityATKNPCLootItemRatio=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 1<br>
 >Description: Multiplies the amount of items dropped by a raid NPC on death.<br>
 >Required to be set: No<br>
 >Found under: *NPCs*<br>
@@ -950,6 +1018,8 @@
 
 `GMHFTrapMaxNum=0`
 
+>Value Range: 0-10000<br>
+>Value Increment: 10<br>
 >Description: Max number of traps that can be within Beacon coverage.<br>
 >Required to be set: No<br>
 >Found under: *Construct DEF*<br>
@@ -960,6 +1030,8 @@
 
 `GMHFTurretMaxNum=0`
 
+>Value Range: 0-10000<br>
+>Value Increment: 10<br>
 >Description: Max number of turrets that can be within Beacon coverage.<br>
 >Required to be set: No<br>
 >Found under: *Construct DEF*<br>
@@ -970,6 +1042,8 @@
 
 `GMConstructDefenseRatio=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 0.1<br>
 >Description: Damage taken is multiplied by this value.<br>
 >Required to be set: No<br>
 >Found under: *Construct DEF*<br>
@@ -980,6 +1054,8 @@
 
 `GMTrapDefenseRatio=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 0.1<br>
 >Description: Damage taken is multiplied by this value.<br>
 >Required to be set: No<br>
 >Found under: *Construct DEF*<br>
@@ -990,6 +1066,8 @@
 
 `GMTurretDefenseRatio=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 0.1<br>
 >Description: Damage taken is multiplied by this value.<br>
 >Required to be set: No<br>
 >Found under: *Construct DEF*<br>
@@ -1000,6 +1078,8 @@
 
 `GMTrapDamageRatio=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 0.1<br>
 >Description: Multiplies damage dealt by traps.<br>
 >Required to be set: No<br>
 >Found under: *Construct DEF*<br>
@@ -1010,6 +1090,8 @@
 
 `GMTurretDamageRatio=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 0.1<br>
 >Description: Multiplies damage dealt by turrets.<br>
 >Required to be set: No<br>
 >Found under: *Construct DEF*<br>
@@ -1032,6 +1114,8 @@
 
 `GMConstructReturnHPRatio=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 1<br>
 >Description: Multiplies the Durability recovery speed of placed Constructs.<br>
 >Required to be set: No<br>
 >Found under: *Construct DEF*<br>
@@ -1042,6 +1126,8 @@
 
 `GMHouseFlagRepairHealthRatio=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 1<br>
 >Description: Multiplies the Durability recovery speed of Constructs within auto-repair range of a Beacon.<br>
 >Required to be set: No<br>
 >Found under: *Construct DEF*<br>
@@ -1052,6 +1138,8 @@
 
 `GMTTC_Oil_Rate=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 0.1<br>
 >Description: Multiplies resources collected from Oil Wells.<br>
 >Required to be set: No<br>
 >Found under: *Construct DEF*<br>
@@ -1062,6 +1150,8 @@
 
 `GMWaterCollecter_Rate=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 0.1<br>
 >Description: Multiplies resources collected from Dew Collectors.<br>
 >Required to be set: No<br>
 >Found under: *Construct DEF*<br>
@@ -1072,6 +1162,8 @@
 
 `GMTTC_Ore_Rate=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 0.1<br>
 >Description: Multiplies resources collected from Mines.<br>
 >Required to be set: No<br>
 >Found under: *Construct DEF*<br>
@@ -1082,6 +1174,8 @@
 
 `GMTTC_Fish_Rate=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 0.1<br>
 >Description: Multiplies resources collected from Fish Baskets.<br>
 >Required to be set: No<br>
 >Found under: *Construct DEF*<br>
@@ -1092,6 +1186,8 @@
 
 `CHFDamagedByPlayer=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 0.1<br>
 >Description: Damage that beacons take from player firearms is multiplied by this value.<br>
 >Required to be set: No<br>
 >Found under: *Construct DEF*<br>
@@ -1102,6 +1198,8 @@
 
 `CHFDamagedByVehicle=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 0.1<br>
 >Description: Damage that beacons take from player vehicles is multiplied by this value.<br>
 >Required to be set: No<br>
 >Found under: *Construct DEF*<br>
@@ -1112,6 +1210,8 @@
 
 `CHFDamagedByNpc=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 0.1<br>
 >Description: Damage that beacons take from NPC attacks is multiplied by this value.<br>
 >Required to be set: No<br>
 >Found under: *Construct DEF*<br>
@@ -1122,6 +1222,8 @@
 
 `GMHouseFlagExcitantTime=3`
 
+>Value Range: 0-24<br>
+>Value Increment: 1<br>
 >Description: Sets the amount of time that beacons can be attacked. The starting time of this period is set in-game.<br>
 >Required to be set: No<br>
 >Found under: *Construct DEF*<br>
@@ -1144,6 +1246,8 @@
 
 `GMTreeGainRate=1`
 
+>Value Range: 0-1000<br>
+>Value Increment: 1<br>
 >Description: Multiplies amount of wood collected.<br>
 >Required to be set: No<br>
 >Found under: *Resources*<br>
@@ -1154,6 +1258,8 @@
 
 `GMBushGainRate=1`
 
+>Value Range: 0-1000<br>
+>Value Increment: 1<br>
 >Description: Multiplies amount of plants collected.<br>
 >Required to be set: No<br>
 >Found under: *Resources*<br>
@@ -1164,6 +1270,8 @@
 
 `GMOreGainRate=1`
 
+>Value Range: 0-1000<br>
+>Value Increment: 1<br>
 >Description: Multiplies amount of ore collected.<br>
 >Required to be set: No<br>
 >Found under: *Resources*<br>
@@ -1174,6 +1282,8 @@
 
 `GMCropVegetableReapRatio=1`
 
+>Value Range: 0-1000<br>
+>Value Increment: 1<br>
 >Description: Multiplies amount of crops collected.<br>
 >Required to be set: No<br>
 >Found under: *Resources*<br>
@@ -1196,6 +1306,8 @@
 
 `GMCropVegetableGrowRatio=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 0.1<br>
 >Description: Multiplies growth speed of planted crops.<br>
 >Required to be set: No<br>
 >Found under: *Resources*<br>
@@ -1206,6 +1318,8 @@
 
 `GMMeleeNpcDamageRatio=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 1<br>
 >Description: Multiplies melee weapon damage that characters deal to NPCs.<br>
 >Required to be set: No<br>
 >Found under: *Combat*<br>
@@ -1216,6 +1330,8 @@
 
 `GMRangedNpcDamageRatio=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 1<br>
 >Description: Multiplies ranged weapon damage that characters deal to NPCs.<br>
 >Required to be set: No<br>
 >Found under: *Combat*<br>
@@ -1226,6 +1342,8 @@
 
 `GMMeleePlayerDamageRatio=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 1<br>
 >Description: Multiplies melee weapon damage that characters deal to players.<br>
 >Required to be set: No<br>
 >Found under: *Combat*<br>
@@ -1236,6 +1354,8 @@
 
 `GMRangedPlayerDamageRatio=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 1<br>
 >Description: Multiplies ranged weapon damage that characters deal to players.<br>
 >Required to be set: No<br>
 >Found under: *Combat*<br>
@@ -1246,6 +1366,8 @@
 
 `GMMeleeConstructDamageRatio=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 1<br>
 >Description: Multiplies melee weapon damage that characters deal to Constructs.<br>
 >Required to be set: No<br>
 >Found under: *Combat*<br>
@@ -1256,6 +1378,8 @@
 
 `GMRangedConstructDamageRatio=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 1<br>
 >Description: Multiplies ranged weapon damage that characters deal to Constructs.<br>
 >Required to be set: No<br>
 >Found under: *Combat*<br>
@@ -1266,6 +1390,8 @@
 
 `GMToolDamageRate=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 1<br>
 >Description: Multiplies damage that tools deal to resources.<br>
 >Required to be set: No<br>
 >Found under: *Combat*<br>
@@ -1276,6 +1402,8 @@
 
 `GMDurabilityCostRatio=1`
 
+>Value Range: 0-10<br>
+>Value Increment: 0.1<br>
 >Description: Multiplies durability lost when using tools, weapons, and armor.<br>
 >Required to be set: No<br>
 >Found under: *Combat*<br>
@@ -1286,6 +1414,8 @@
 
 `GMVehiclePlayerDamageRatio=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 1<br>
 >Description: Multiplies the amount of damage vehicles deal to players.<br>
 >Required to be set: No<br>
 >Found under: *Vehicles*<br>
@@ -1296,6 +1426,8 @@
 
 `GMVehicleConstructDamageRatio=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 1<br>
 >Description: Multiplies the amount of damage vehicles deal to Constructs.<br>
 >Required to be set: No<br>
 >Found under: *Vehicles*<br>
@@ -1306,9 +1438,8 @@
 
 `GMVehicleDamageRate=1`
 
+>Value Range: 0-100<br>
+>Value Increment: 1<br>
 >Description: Multiplies the amount of resources collected by vehicles.<br>
 >Required to be set: No<br>
 >Found under: *Vehicles*<br>
-
-*** 
-
