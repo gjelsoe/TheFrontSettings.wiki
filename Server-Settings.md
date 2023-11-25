@@ -1,4 +1,4 @@
-## The Front Server Options and Default Values. Some may be omitted others Must be included.(Version **1.0.15**)
+## The Front Server Options and Default Values. Some may be omitted others Must be included. (Version **1.0.15**)
 
 ### Server Name
 `ServerName=`<br>
