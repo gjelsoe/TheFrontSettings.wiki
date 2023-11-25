@@ -1,6 +1,9 @@
 ## Overview
 
+The following Commands can be used in Admin Console by pressing "`".
 
+>Where Account ID is need, it might be nesserry to use STEAM:7656xxxxxxxxxxxxx for adding a STEAMID and EOS:xxxxxxxxx for EPIC<br>
+>Source: [pharrisee](https://github.com/pharrisee/TheFrontLinuxServerInfo#admins-and-admin-levels)
 
 ## Admin Commands
 
@@ -178,4 +181,4 @@
 |GMSpawnNPCByPlayerGuid [creatureID] [level] [amount] [meter] [playerID]|Spawns the specified creature with specified level in the specified radius of the respective player. If no player is specified, the creature spawns around you.|
 |GMSpawnPetByPlayerGuid [creatureID] [level] [amount] [meter] [playerID]|Spawns the specified level creature within the specified radius of the player. If no player is specified, the creature spawns around you|
 
-Source: 4netplayers.com
+Admin Commands Source: 4netplayers.com
