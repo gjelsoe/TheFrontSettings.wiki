@@ -14,6 +14,8 @@ Found under: *Basic Server Settings*<br><br>
 
 ### Server Player Limit
 `QueueThreshold=40`<br>
+Value Range: 1-80<br>
+Value Increment: 1<br>
 Description: The max number of players on your server.<br>
 Required to be set: **Yes**<br>
 Found under: *Basic Server Settings*<br><br>
@@ -74,24 +76,32 @@ Found under: *Basic Server Settings*<br><br>
 
 ### Daily Backup Times
 `BackupTimesPerDay=6`<br>
+Value Range: 1-24<br>
+Value Increment: 1<br>
 Description: -TBD-<br>
 Required to be set: No<br>
 Found under: *Basic Server Settings*<br><br>
 
 ### Backup Retention Period
 `BackupRetainedDays=7`<br>
+Value Range: 1-30<br>
+Value Increment: 1<br>
 Description: Backups whose retention period is exceeded will be overwritten by new backups<br>
 Required to be set: No<br>
 Found under: *Basic Server Settings*<br><br>
 
 ### Server save interval
 `SaveWorldInterval=300`<br>
+Value Range: 150-600<br>
+Value Increment: 1<br>
 Description: Server archive interval (in seconds)<br>
 Required to be set: **Yes**<br>
 Found under: *Adv. Server Settings*<br><br>
 
 ### Item stack rate
 `GMOverlapRatio=1`<br>
+Value Range: 1-100<br>
+Value Increment: 1<br>
 Description: Stack limit for each type of item.<br>
 Required to be set: No<br>
 Found under: *Adv. Server Settings*<br><br>
@@ -104,6 +114,8 @@ Found under: *Adv. Server Settings*<br><br>
 
 ### Starting inventory size
 `GMBagInitGirdNum=40`<br>
+Value Range: 1-80<br>
+Value Increment: 1<br>
 Description: How many inventory slots a new character gets by default.<br>
 Required to be set: No<br>
 Found under: *Adv. Server Settings*<br><br>
@@ -242,6 +254,8 @@ Found under: *Adv. Server Settings*<br><br>
 
 ### Squad Member Limit
 `GuildMemberMax=6`<br>
+Value Range: 6-20<br>
+Value Increment: 1<br>
 Description: -TBD-<br>
 Required to be set: No<br>
 Found under: *Adv. Server Settings*<br><br>
@@ -332,24 +346,32 @@ Found under: *Survival*<br><br>
 
 ### HP rate
 `PlayerMaxHealthRate=1`<br>
+Value Range: 1-100<br>
+Value Increment: 0.1<br>
 Description: Multiplies max HP.<br>
 Required to be set: No<br>
 Found under: *Survival*<br><br>
 
 ### HP recovery rate
 `HealthRecoverRate=1`<br>
+Value Range: 1-100<br>
+Value Increment: 0.1<br>
 Description: HP recovery will be multiplied by this value.<br>
 Required to be set: No<br>
 Found under: *Survival*<br><br>
 
 ### Stamina rate
 `PlayerMaxStaminaRate=1`<br>
+Value Range: 1-100<br>
+Value Increment: 0.1<br>
 Description: Multiplies max stamina.<br>
 Required to be set: No<br>
 Found under: *Survival*<br><br>
 
 ### Stamina recovery rate
 `StaminaRecoverRate=1`<br>
+Value Range: 1-100<br>
+Value Increment: 0.1<br>
 Description: Stamina recovery will be multiplied by this value.<br>
 Required to be set: No<br>
 Found under: *Survival*<br><br>
@@ -362,6 +384,8 @@ Found under: *Survival*<br><br>
 
 ### Max fullness multiplier
 `PlayerMaxHungerRate=1`<br>
+Value Range: 1-100<br>
+Value Increment: 0.1<br>
 Description: Max Fullness will be multiplied by this value.<br>
 Required to be set: No<br>
 Found under: *Survival*<br><br>
@@ -374,12 +398,16 @@ Found under: *Survival*<br><br>
 
 ### Fullness from food rate
 `GMBodyHungerAddRate=1`<br>
+Value Range: 1-100<br>
+Value Increment: 0.1<br>
 Description: Multiplies amount of Fullness recovered by eating.<br>
 Required to be set: No<br>
 Found under: *Survival*<br><br>
 
 ### Max hydration multiplier
 `MaxBodyWaterRate=1`<br>
+Value Range: 1-100<br>
+Value Increment: 0.1<br>
 Description: Max Hydration will be multiplied by this value.<br>
 Required to be set: No<br>
 Found under: *Survival*<br><br>
@@ -392,18 +420,24 @@ Found under: *Survival*<br><br>
 
 ### Hydration from water rate
 `GMBodyWaterAddRate=1`<br>
+Value Range: 1-100<br>
+Value Increment: 0.1<br>
 Description: Multiplies amount of Hydration recovered by drinking.<br>
 Required to be set: No<br>
 Found under: *Survival*<br><br>
 
 ### Max O2 multiplier
 `MaxBreathRate=1`<br>
+Value Range: 1-100<br>
+Value Increment: 0.1<br>
 Description: Multiplies max Oxygen.<br>
 Required to be set: No<br>
 Found under: *Survival*<br><br>
 
 ### Max Oxygen will be multiplied by this value.
 `BreathRecoverRate=1`<br>
+Value Range: 1-100<br>
+Value Increment: 0.1<br>
 Description: Max Oxygen will be multiplied by this value.<br>
 Required to be set: No<br>
 Found under: *Survival*<br><br>
@@ -416,6 +450,8 @@ Found under: *Survival*<br><br>
 
 ### Med recovery rate
 `GMPlayerHealthRate=1`<br>
+Value Range: 1-100<br>
+Value Increment: 0.1<br>
 Description: Multiplies amount of HP recovered from meds.<br>
 Required to be set: No<br>
 Found under: *Survival*<br><br>
@@ -434,6 +470,8 @@ Found under: *NPCs*<br><br>
 
 ### Monster NPC corpse despawn time
 `AnimalBodyStayTime=300`<br>
+Value Range: 10-300<br>
+Value Increment: 1<br>
 Description: Animal NPC corpses will disappear after this amount of time (in seconds)<br>
 Required to be set: No<br>
 Found under: *NPCs*<br><br>
@@ -452,6 +490,8 @@ Found under: *NPCs*<br><br>
 
 ### Wild NPC starting lv. rate
 `NpcSpawnLevelRatio=1`<br>
+Value Range: 1-100<br>
+Value Increment: 1<br>
 Description: Multiplies the level of wild NPCs, making them more powerful.<br>
 Required to be set: No<br>
 Found under: *NPCs*<br><br>
@@ -464,18 +504,24 @@ Found under: *NPCs*<br><br>
 
 ### Wild NPC HP rate
 `WildNPCHealthRate=1`<br>
+Value Range: 0.1-100<br>
+Value Increment: 0.1<br>
 Description: Multiplies the HP of wild NPCs.<br>
 Required to be set: No<br>
 Found under: *NPCs*<br><br>
 
 ### Wild NPC speed rate
 `WildNPCSpeedRate=1`<br>
+Value Range: 0.1-5<br>
+Value Increment: 0.1<br>
 Description: Multiplies the movement speed of wild NPCs.<br>
 Required to be set: No<br>
 Found under: *NPCs*<br><br>
 
 ### Raid NPC lv. rate
 `CityNPCLevelRate=1`<br>
+Value Range: 1-100<br>
+Value Increment: 1<br>
 Description: Multiplies the level of raid NPCs, making them more powerful.<br>
 Required to be set: No<br>
 Found under: *NPCs*<br><br>
@@ -488,18 +534,24 @@ Found under: *NPCs*<br><br>
 
 ### Raid NPC HP rate
 `CityNPCHealthRate=1`<br>
+Value Range: 0.1-100<br>
+Value Increment: 0.1<br>
 Description: Multiplies the HP of raid NPCs.<br>
 Required to be set: No<br>
 Found under: *NPCs*<br><br>
 
 ### Raid NPC speed multiplier
 `CityNPCSpeedRate=1`<br>
+Value Range: 0.1-5<br>
+Value Increment: 0.1<br>
 Description: Multiplies the movement speed of raid NPCs.<br>
 Required to be set: No<br>
 Found under: *NPCs*<br><br>
 
 ### Raid NPC amt rate
 `CityNPCNumRate=1`<br>
+Value Range: 0.1-100<br>
+Value Increment: 0.1<br>
 Description: Multiplies the total amount of raid NPCs summoned each round.<br>
 Required to be set: No<br>
 Found under: *NPCs*<br><br>
@@ -524,12 +576,16 @@ Found under: *NPCs*<br><br>
 
 ### Player Beacon limit
 `GMMaxHouseFlagNumber=1`<br>
+Value Range: 1-5<br>
+Value Increment: 1<br>
 Description: Max number of Beacons each player can build.<br>
 Required to be set: No<br>
 Found under: *Construct DEF*<br><br>
 
 ### Player work Construct limit
 `GMSetGJConstructMaxNumRatio=1`<br>
+Value Range: 1-10<br>
+Value Increment: 1<br>
 Description: Max number of work-type Constructs each player can build will be multiplied by this value.<br>
 Required to be set: No<br>
 Found under: *Construct DEF*<br><br>
@@ -578,6 +634,8 @@ Found under: *Construct DEF*<br><br>
 
 ### Construct DUR rate
 `GMConstructMaxHealthRatio=1`<br>
+Value Range: 0.1-100<br>
+Value Increment: 0.1<br>
 Description: Multiplies the max Durability of Constructs.<br>
 Required to be set: No<br>
 Found under: *Construct DEF*<br><br>
@@ -644,6 +702,8 @@ Found under: *Construct DEF*<br><br>
 
 ### Resource collection rate
 `GMMaxRetrieveProductsRate=-1`<br>
+Value Range: -1-1000<br>
+Value Increment: 1<br>
 Description: Controls max gains from collection. This value must be bigger than other collection rates.<br>
 Required to be set: No<br>
 Found under: *Resources*<br><br>
@@ -674,6 +734,8 @@ Found under: *Resources*<br><br>
 
 ### Animal production rate
 `GMFleshGainRate=1`<br>
+Value Range: 1-1000<br>
+Value Increment: 1<br>
 Description: Multiplies amount of items collected from corpses.<br>
 Required to be set: No<br>
 Found under: *Resources*<br><br>
