@@ -1,6 +1,6 @@
 # The Front Server Options and Default Values **Minimal**.
 
-This should be absolute **minimum** Settings need to run the Server. (Version **1.0.15**)
+This should be absolute **minimum** Settings need to run the Server. (Version **1.0.16**)
 
 ## Basic Server Settings
 
