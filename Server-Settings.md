@@ -1,6 +1,6 @@
 # The Front Server Options and Default Values.
 
-Some may be omitted others Must be included. (Version **1.0.16**)
+Some may be omitted others Must be included. (Version **1.0.17**)
 
 ## Basic Server Settings
 
