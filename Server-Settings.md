@@ -1,6 +1,6 @@
 # The Front Server Options and Default Values.
 
-Some may be omitted others Must be included. (Version **1.0.18**)
+Some may be omitted others Must be included. (Version **1.0.19**)
 
 ## Basic Server Settings
 
@@ -70,7 +70,7 @@ Some may be omitted others Must be included. (Version **1.0.18**)
 
 `ClearSeverTime=`
 
->Description: Sets the time at which all server data will be wiped. (Format: YYYY-MM-DD)<br>
+>Description: "Sets the time at which all server data will be wiped. (Format: YYYY-MM-DD). Enter -- to disable all server data wipes"<br>
 >Required to be set: No<br>
 >Found under: *Basic Server Settings*<br>
 
@@ -436,7 +436,7 @@ Some may be omitted others Must be included. (Version **1.0.18**)
 
 `GuildMemberMax=6`
 
->Value Range: 6-20<br>
+>Value Range: 1-20<br>
 >Value Increment: 1<br>
 >Description: -TBD-<br>
 >Required to be set: No<br>
