@@ -132,7 +132,7 @@ This should be absolute **minimum** Settings need to run the Server. (Version **
 
 ### Enable anticheat?
 
-`UseACE=True`
+`UseEAC=True`
 
 >Description: Toggles anticheat.<br>
 >Required to be set: **Yes**<br>
