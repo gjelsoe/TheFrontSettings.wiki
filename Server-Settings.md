@@ -404,7 +404,7 @@ Some may be omitted others Must be included. (Version **1.0.19**)
 
 ### Enable anticheat?
 
-`UseACE=True`
+`UseEAC=True`
 
 >Description: Toggles anticheat.<br>
 >Required to be set: **Yes**<br>
