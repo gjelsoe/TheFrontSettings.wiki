@@ -30,7 +30,7 @@ It can also be used with some Server settings such as [CharacterInitItem](https:
 
 ## Structure
 
-Item|ItemID|
+|Item|ItemID|
 |---|---|
 |Wood Foundation|1101|
 |Wood Foundation - uncommon|11011|
@@ -1316,27 +1316,27 @@ Item|ItemID|
 
 |Item|ItemID|
 |---|---|
-|#NV|2301|
-|#NV|2302|
-|#NV|2303|
-|#NV|2304|
-|#NV|2305|
-|#NV|2306|
+|Gun Mount|2301|
+|Rocket Pod|2302|
+|Anti-tank Launcher Mount|2303|
+|ASM Launcher Mount|2304|
+|SAM Launcher Mount|2305|
+|AAM Launcher Mount|2306|
 
 ## Vehicle Ammo
 
 |Item|ItemID|
 |---|---|
-|#NV|2331|
-|#NV|2332|
-|#NV|2333|
-|#NV|2334|
-|#NV|2335|
-|#NV|2336|
-|#NV|2337|
-|#NV|2338|
-|#NV|2339|
-|#NV|2340|
+|Small AP Ammo|2331|
+|Medium AP Ammo|2332|
+|Large AP Ammo|2333|
+|Large HE Ammo|2334|
+|Large Tungsten AP Ammo|2335|
+|Smoke Grenade|2336|
+|Jammer|2337|
+|Standard HE Rocket|2338|
+|Standard Anti-tank Missile|2339|
+|Standard Anti-air Missile|2340|
 
 ## Vehicle Accessory
 
@@ -1494,14 +1494,15 @@ Item|ItemID|
 |Oil Sand|2931|
 |Water|2932|
 |Cactus Water|2933|
-|#NV|2934|
+|Rotten Vegetables|2934|
 |Rotten Matter|2935|
+|Hops|2936|
 
 ## Seed
 
 |Item|ItemID|
 |---|---|
-|#NV|3001|
+|Fern Seed|3001|
 |Dandelion Seed|3002|
 |Poppy Seed|3003|
 |Wheat Seed|3004|
@@ -1529,5 +1530,16 @@ Item|ItemID|
 |Spacetime Beacon V|3206|
 |Spacetime Beacon VI|3207|
 |Creature Lure|3208|
+|Bunker|3209|
+|Medical Bed|3210|
+|Ramp|3211|
+|Pack Reclaimer|3212|
 
 Source: 4netplayers.com
+
+
+
+
+
+
+
