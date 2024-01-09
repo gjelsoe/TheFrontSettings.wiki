@@ -404,7 +404,7 @@ Some may be omitted others Must be included. (Version **1.0.20**)
 
 ### Enable anticheat?
 
-`UseEAC=True`
+`EnableAntiCheat=True`
 
 >Description: Toggles anticheat.<br>
 >Required to be set: **Yes**<br>
@@ -439,6 +439,18 @@ Some may be omitted others Must be included. (Version **1.0.20**)
 >Value Range: 1-20<br>
 >Value Increment: 1<br>
 >Description: -TBD-<br>
+>Required to be set: No<br>
+>Found under: *Adv. Server Settings*<br>
+
+*** 
+
+### Follower maximum rank
+
+`FollowNpcMaxLevel=120`
+
+>Value Range: 60-999<br>
+>Value Increment: 1<br>
+>Description: Follower cannot grow higher than this<br>
 >Required to be set: No<br>
 >Found under: *Adv. Server Settings*<br>
 
