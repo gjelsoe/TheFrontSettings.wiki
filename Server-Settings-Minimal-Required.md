@@ -1,6 +1,6 @@
 # The Front Server Options and Default Values **Minimal**.
 
-This should be absolute **minimum** Settings need to run the Server. (Version **1.0.20**)
+This should be absolute **minimum** Settings need to run the Server. (Version **1.0.22**)
 
 ## Basic Server Settings
 
@@ -132,7 +132,7 @@ This should be absolute **minimum** Settings need to run the Server. (Version **
 
 ### Enable anticheat?
 
-`UseEAC=True`
+`EnableAntiCheat=True`
 
 >Description: Toggles anticheat.<br>
 >Required to be set: **Yes**<br>
